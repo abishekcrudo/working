@@ -1,0 +1,5 @@
+header : #F7DBA7
+body : #F1AB86
+body2 : #C57B57
+body3 : #1E2D2F
+footer : #041F1E

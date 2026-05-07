@@ -1,0 +1,47 @@
+/* 
+-------------CUSTOM PROPERTIES----------------
+*/
+:root {
+  --header: #f7dba7;
+  --body1: #f1ab86;
+  --body2: #c57b57;
+  --body3: #1e2d2f;
+  --footer: #041f1e;
+}
+
+/* 
+-------------GLOBAL STYLES----------------
+*/
+a {
+  color: var(--body3);
+}
+
+#heading1 {
+  text-align: center;
+}
+
+/* 
+-------------HEADER AND FOOTER STYLE----------------
+*/
+.headerClass {
+  height: 300px;
+  background-image: url(../images/header_background.png);
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: 100px;
+}
+.navigationheaderClass {
+  background-color: var(--header);
+  color: white;
+}
+.footerClass {
+  background-color: var(--footer);
+  color: whitesmoke;
+}
+
+/* 
+-------------MAIN BODY STYLES----------------
+*/
+.transactionResponse {
+  background-color: var(--body2);
+}

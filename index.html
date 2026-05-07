@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Expense tracker</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="build/demo.js"></script>
+  </head>
+  <body>
+    <header class="headerClass">
+      <nav class="navigationheaderClass">
+        <ul id="headerList">
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Add Transaction</a></li>
+          <li><a href="#">View Transactions</a></li>
+          <li><a href="#">Statistics</a></li>
+          <li><a href="#">Export</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+      <h1 id="heading1">Welcome to Expense Tracker</h1>
+    </header>
+    <main>
+      <br />
+      <div
+        id="editModal"
+        style="
+          display: none;
+          position: fixed;
+          top: 20%;
+          left: 40%;
+          background: white;
+          padding: 20px;
+          border: 1px solid black;
+        "
+      >
+        <h3>Edit Transaction</h3>
+
+        <input id="editAmount" placeholder="Amount" /><br /><br />
+        <input id="editDescription" placeholder="Description" /><br /><br />
+        <input id="editCategory" placeholder="Category" /><br /><br />
+
+        <select id="editType">
+          <option value="Income">Income</option>
+          <option value="Expense">Expense</option>
+        </select>
+
+        <br /><br />
+
+        <button id="saveEdit">Save</button>
+        <button id="closeModal">Close</button>
+      </div>
+      <form id="inputTransactionForm" name="TransactionDetails">
+        <legend>Enter the details to save the transaction!!!!</legend>
+        <div>
+          <label for="inputAmount">Amount: </label>
+          <input
+            type="number"
+            name="inputAmount"
+            id="inputAmount"
+            placeholder="Enter amount"
+            required
+          />
+        </div>
+        <div>
+          <label for="inputDescription">Description: </label>
+          <input
+            type="text"
+            id="inputDescription"
+            placeholder="Enter description"
+            required
+          />
+        </div>
+        <div>
+          <label for="inputCategory">Category: </label>
+          <select id="inputCategory" name="inputCategory">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Bills</option>
+            <option selected>Miscleaneous</option>
+          </select>
+        </div>
+        <div>
+          <label for="inputType">Type: </label>
+          <select id="inputType">
+            <option>Expense</option>
+            <option selected>Income</option>
+            <option>Others</option>
+          </select>
+        </div>
+        <button type="button" id="addBtn">Add Transaction</button>
+        <button type="button" id="clearBtn">Clear Transaction</button>
+      </form>
+      <div id="divTransactions" class="transactionResponse">
+        <h2 id="headingTable">Expense Tracker</h2>
+        Filter by Description/Type/Category : <input id="filterSearch" /><br />
+        <button id="deleteExpenseTracker">Delete</button>
+        <table id="listofTransactions" title="List  of Transactions" type="1">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+        <div>
+          <p1 id="totalBalance"></p1><br />
+          <p1 id="totalExpense"></p1><br />
+          <p1 id="totalIncome"></p1><br />
+        </div>
+      </div>
+    </main>
+    <footer class="footerClass">This is the Abishek's Expense Tracker</footer>
+  </body>
+</html>
